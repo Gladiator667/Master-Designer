@@ -1,6 +1,6 @@
 ---
 name: web-design-references
-description: Reference-driven website design. Before designing any website, landing page, homepage, section, hero, footer or background, ask the client for their own reference sites, then pull 3-5 references from curated galleries (landdding.com, landingfolio.com, recent.design, footer.design, backgrounds.supply), extract what makes each one work, and build the design from that synthesis. Reads a live reference library that refreshes itself every 2 weeks. Use whenever the user asks to design, mock up, redesign or prototype a website or web page, even if they never mention references or inspiration.
+description: Reference-driven website design. Before designing any website, landing page, homepage, section, hero, footer or background, ask the client for their own reference sites, then pull 3-5 references from curated galleries (landdding.com, landingfolio.com, recent.design, footer.design, backgrounds.supply), extract what makes each one work, and build the design from that synthesis. Reads a live reference library that refreshes itself weekly. Use whenever the user asks to design, mock up, redesign or prototype a website or web page, even if they never mention references or inspiration.
 ---
 
 # Web Design References
@@ -9,7 +9,7 @@ Design websites from real, current references instead of from memory. Every desi
 starts from the client's taste plus 3-5 hand-picked references, and the reference library
 refreshes itself from the web.
 
-Live library (source of truth, refreshed every 2 weeks by a scheduled agent):
+Live library (source of truth, refreshed weekly by a scheduled agent):
 - Sources: https://raw.githubusercontent.com/Gladiator667/Master-Designer/main/library/sources.md
 - Library: https://raw.githubusercontent.com/Gladiator667/Master-Designer/main/library/library.md
 - Repo: https://github.com/Gladiator667/Master-Designer
@@ -21,7 +21,7 @@ Bundled fallback copies (may be stale): `references/sources.md`, `references/lib
 1. Fetch the live **Sources** and **Library** URLs above and use them as the reference library.
 2. If the fetch fails, use the bundled `references/` copies and say in one line that the
    live library was unreachable.
-3. Read `last_refreshed:` in sources. If it is **more than 21 days ago**, or the library has
+3. Read `last_refreshed:` in sources. If it is **more than 10 days ago**, or the library has
    fewer than 5 entries in the category you need, don't stop: browse the galleries live in
    Step 2 for extra picks, and mention in one line that the library is overdue for a refresh.
 
@@ -111,6 +111,6 @@ List sites the client disliked under "Avoid" with the reason. The user can paste
 
 ## Self-update
 
-A scheduled agent runs `REFRESH.md` in the repo every 2 weeks: adds new gallery entries,
+A scheduled agent runs `REFRESH.md` in the repo every week: adds new gallery entries,
 prunes dead links, discovers new sources and commits to `main`. Step 0 reads that live, so
 no re-upload is needed. Re-upload the skill only when these instructions change.

@@ -1,4 +1,4 @@
-# Reference Library Refresh (run by scheduled agent every 2 weeks)
+# Reference Library Refresh (run by scheduled agent every week)
 
 Work in this repo. Edit only files in `library/`. Commit and push to `main`.
 
